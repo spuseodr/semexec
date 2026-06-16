@@ -1,0 +1,11 @@
+[package]
+name = "semexec"
+version = "0.1.0"
+edition = "2021"
+description = "Semantic Execution Engine with Glyphic Substrate and Amber Chamber"
+
+[dependencies]
+
+[[bin]]
+name = "semexec"
+path = "src/main.rs"
